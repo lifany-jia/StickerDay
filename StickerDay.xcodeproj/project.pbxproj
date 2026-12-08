@@ -1,0 +1,586 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		100000000000000000000024 /* StickerCaptureController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000123 /* StickerCaptureController.swift */; };
+		100000000000000000000019 /* CameraStickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000120 /* CameraStickerView.swift */; };
+		BA0000000000000000000001 /* PhotoMarkupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0000000000000000000002 /* PhotoMarkupView.swift */; };
+		100000000000000000000020 /* StickerPhotoProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000121 /* StickerPhotoProcessor.swift */; };
+		E41920000000000000000301 /* StickerMaskEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E41920000000000000000401 /* StickerMaskEditorView.swift */; };
+		E41920000000000000000302 /* StickerEditMask.swift in Sources */ = {isa = PBXBuildFile; fileRef = E41920000000000000000402 /* StickerEditMask.swift */; };
+		100000000000000000000021 /* CustomStickerArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000122 /* CustomStickerArtwork.swift */; };
+		100000000000000000000022 /* LocalStickerAssetStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000117 /* LocalStickerAssetStore.swift */; };
+		100000000000000000000023 /* SubjectSelectionMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000118 /* SubjectSelectionMap.swift */; };
+		100000000000000000000018 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000110 /* LaunchScreen.storyboard */; };
+		100000000000000000000001 /* StickerDayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000101 /* StickerDayApp.swift */; };
+		100000000000000000000002 /* TodayRecordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000102 /* TodayRecordView.swift */; };
+		100000000000000000000003 /* TodayRecordViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000103 /* TodayRecordViewModel.swift */; };
+		100000000000000000000007 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000105 /* StatsView.swift */; };
+		100000000000000000000008 /* StatsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000106 /* StatsViewModel.swift */; };
+		100000000000000000000009 /* AppFonts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000107 /* AppFonts.swift */; };
+		100000000000000000000004 /* StickerDayModels.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 100000000000000000000201 /* StickerDayModels.framework */; };
+		100000000000000000000005 /* StickerDayModels.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 100000000000000000000201 /* StickerDayModels.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		100000000000000000000006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000104 /* Assets.xcassets */; };
+		100000000000000000000010 /* SiyinSong-Regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000108 /* SiyinSong-Regular.otf */; };
+		100000000000000000000017 /* CheeseFoamOolongSongLite-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000109 /* CheeseFoamOolongSongLite-Bold.ttf */; };
+		100000000000000000000011 /* LocalDate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000111 /* LocalDate.swift */; };
+		100000000000000000000012 /* StickerModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000112 /* StickerModels.swift */; };
+		100000000000000000000013 /* DiaryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000113 /* DiaryModels.swift */; };
+		100000000000000000000014 /* DefaultStickerLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000114 /* DefaultStickerLibrary.swift */; };
+		100000000000000000000015 /* LocalAppData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000115 /* LocalAppData.swift */; };
+		100000000000000000000016 /* LocalJSONStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000116 /* LocalJSONStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		100000000000000000000301 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 100000000000000000000501 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 100000000000000000000402;
+			remoteInfo = StickerDayModels;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		100000000000000000000611 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				100000000000000000000005 /* StickerDayModels.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		100000000000000000000123 /* StickerCaptureController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerCaptureController.swift; sourceTree = "<group>"; };
+		100000000000000000000120 /* CameraStickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraStickerView.swift; sourceTree = "<group>"; };
+		BA0000000000000000000002 /* PhotoMarkupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoMarkupView.swift; sourceTree = "<group>"; };
+		100000000000000000000121 /* StickerPhotoProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerPhotoProcessor.swift; sourceTree = "<group>"; };
+		E41920000000000000000401 /* StickerMaskEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerMaskEditorView.swift; sourceTree = "<group>"; };
+		E41920000000000000000402 /* StickerEditMask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerEditMask.swift; sourceTree = "<group>"; };
+		100000000000000000000122 /* CustomStickerArtwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomStickerArtwork.swift; sourceTree = "<group>"; };
+		100000000000000000000117 /* LocalStickerAssetStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalStickerAssetStore.swift; sourceTree = "<group>"; };
+		100000000000000000000118 /* SubjectSelectionMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubjectSelectionMap.swift; sourceTree = "<group>"; };
+		100000000000000000000110 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		100000000000000000000101 /* StickerDayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerDayApp.swift; sourceTree = "<group>"; };
+		100000000000000000000102 /* TodayRecordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayRecordView.swift; sourceTree = "<group>"; };
+		100000000000000000000103 /* TodayRecordViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayRecordViewModel.swift; sourceTree = "<group>"; };
+		100000000000000000000104 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		100000000000000000000105 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		100000000000000000000106 /* StatsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsViewModel.swift; sourceTree = "<group>"; };
+		100000000000000000000107 /* AppFonts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppFonts.swift; sourceTree = "<group>"; };
+		100000000000000000000108 /* SiyinSong-Regular.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SiyinSong-Regular.otf"; sourceTree = "<group>"; };
+		100000000000000000000109 /* CheeseFoamOolongSongLite-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "CheeseFoamOolongSongLite-Bold.ttf"; sourceTree = "<group>"; };
+		100000000000000000000111 /* LocalDate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalDate.swift; sourceTree = "<group>"; };
+		100000000000000000000112 /* StickerModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerModels.swift; sourceTree = "<group>"; };
+		100000000000000000000113 /* DiaryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiaryModels.swift; sourceTree = "<group>"; };
+		100000000000000000000114 /* DefaultStickerLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultStickerLibrary.swift; sourceTree = "<group>"; };
+		100000000000000000000115 /* LocalAppData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalAppData.swift; sourceTree = "<group>"; };
+		100000000000000000000116 /* LocalJSONStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalJSONStore.swift; sourceTree = "<group>"; };
+		100000000000000000000200 /* StickerDay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StickerDay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		100000000000000000000201 /* StickerDayModels.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = StickerDayModels.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		100000000000000000000601 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000004 /* StickerDayModels.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		100000000000000000000701 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		100000000000000000000801 = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000802 /* Sources */,
+				100000000000000000000803 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		100000000000000000000802 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000804 /* StickerDayApp */,
+				100000000000000000000805 /* StickerDayModels */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		100000000000000000000803 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000200 /* StickerDay.app */,
+				100000000000000000000201 /* StickerDayModels.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		100000000000000000000804 /* StickerDayApp */ = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000123 /* StickerCaptureController.swift */,
+				100000000000000000000120 /* CameraStickerView.swift */,
+				BA0000000000000000000002 /* PhotoMarkupView.swift */,
+				100000000000000000000121 /* StickerPhotoProcessor.swift */,
+				E41920000000000000000401 /* StickerMaskEditorView.swift */,
+				E41920000000000000000402 /* StickerEditMask.swift */,
+				100000000000000000000122 /* CustomStickerArtwork.swift */,
+				100000000000000000000101 /* StickerDayApp.swift */,
+				100000000000000000000102 /* TodayRecordView.swift */,
+				100000000000000000000103 /* TodayRecordViewModel.swift */,
+				100000000000000000000107 /* AppFonts.swift */,
+				100000000000000000000105 /* StatsView.swift */,
+				100000000000000000000106 /* StatsViewModel.swift */,
+				100000000000000000000104 /* Assets.xcassets */,
+				100000000000000000000806 /* Resources */,
+			);
+			path = StickerDayApp;
+			sourceTree = "<group>";
+		};
+		100000000000000000000806 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000110 /* LaunchScreen.storyboard */,
+				100000000000000000000807 /* Fonts */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		100000000000000000000807 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000109 /* CheeseFoamOolongSongLite-Bold.ttf */,
+				100000000000000000000108 /* SiyinSong-Regular.otf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		100000000000000000000805 /* StickerDayModels */ = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000117 /* LocalStickerAssetStore.swift */,
+				100000000000000000000118 /* SubjectSelectionMap.swift */,
+				100000000000000000000111 /* LocalDate.swift */,
+				100000000000000000000112 /* StickerModels.swift */,
+				100000000000000000000113 /* DiaryModels.swift */,
+				100000000000000000000114 /* DefaultStickerLibrary.swift */,
+				100000000000000000000115 /* LocalAppData.swift */,
+				100000000000000000000116 /* LocalJSONStore.swift */,
+			);
+			path = StickerDayModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		100000000000000000000401 /* StickerDay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 100000000000000000000901 /* Build configuration list for PBXNativeTarget "StickerDay" */;
+			buildPhases = (
+				100000000000000000000602 /* Sources */,
+				100000000000000000000603 /* Resources */,
+				100000000000000000000601 /* Frameworks */,
+				100000000000000000000611 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				100000000000000000000302 /* PBXTargetDependency */,
+			);
+			name = StickerDay;
+			productName = StickerDay;
+			productReference = 100000000000000000000200 /* StickerDay.app */;
+			productType = "com.apple.product-type.application";
+		};
+		100000000000000000000402 /* StickerDayModels */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 100000000000000000000902 /* Build configuration list for PBXNativeTarget "StickerDayModels" */;
+			buildPhases = (
+				100000000000000000000702 /* Sources */,
+				100000000000000000000701 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StickerDayModels;
+			productName = StickerDayModels;
+			productReference = 100000000000000000000201 /* StickerDayModels.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		100000000000000000000501 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					100000000000000000000401 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					100000000000000000000402 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+				};
+			};
+			buildConfigurationList = 100000000000000000000900 /* Build configuration list for PBXProject "StickerDay" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hans",
+				en,
+				Base,
+			);
+			mainGroup = 100000000000000000000801;
+			productRefGroup = 100000000000000000000803 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				100000000000000000000401 /* StickerDay */,
+				100000000000000000000402 /* StickerDayModels */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		100000000000000000000603 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000018 /* LaunchScreen.storyboard in Resources */,
+				100000000000000000000006 /* Assets.xcassets in Resources */,
+				100000000000000000000010 /* SiyinSong-Regular.otf in Resources */,
+				100000000000000000000017 /* CheeseFoamOolongSongLite-Bold.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		100000000000000000000602 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000024 /* StickerCaptureController.swift in Sources */,
+				100000000000000000000019 /* CameraStickerView.swift in Sources */,
+				BA0000000000000000000001 /* PhotoMarkupView.swift in Sources */,
+				100000000000000000000020 /* StickerPhotoProcessor.swift in Sources */,
+				E41920000000000000000301 /* StickerMaskEditorView.swift in Sources */,
+				E41920000000000000000302 /* StickerEditMask.swift in Sources */,
+				100000000000000000000021 /* CustomStickerArtwork.swift in Sources */,
+				100000000000000000000001 /* StickerDayApp.swift in Sources */,
+				100000000000000000000002 /* TodayRecordView.swift in Sources */,
+				100000000000000000000003 /* TodayRecordViewModel.swift in Sources */,
+				100000000000000000000009 /* AppFonts.swift in Sources */,
+				100000000000000000000007 /* StatsView.swift in Sources */,
+				100000000000000000000008 /* StatsViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		100000000000000000000702 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000022 /* LocalStickerAssetStore.swift in Sources */,
+				100000000000000000000023 /* SubjectSelectionMap.swift in Sources */,
+				100000000000000000000011 /* LocalDate.swift in Sources */,
+				100000000000000000000012 /* StickerModels.swift in Sources */,
+				100000000000000000000013 /* DiaryModels.swift in Sources */,
+				100000000000000000000014 /* DefaultStickerLibrary.swift in Sources */,
+				100000000000000000000015 /* LocalAppData.swift in Sources */,
+				100000000000000000000016 /* LocalJSONStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		100000000000000000000302 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 100000000000000000000402 /* StickerDayModels */;
+			targetProxy = 100000000000000000000301 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		100000000000000000001001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		100000000000000000001002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		100000000000000000001101 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 7L85RBZCY7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = StickerDay;
+				INFOPLIST_KEY_NSCameraUsageDescription = "拍摄想记录的物品，在设备上抠图制作私人贴纸。照片不会上传。";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.StickerDay;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		100000000000000000001102 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 7L85RBZCY7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = StickerDay;
+				INFOPLIST_KEY_NSCameraUsageDescription = "拍摄想记录的物品，在设备上抠图制作私人贴纸。照片不会上传。";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.StickerDay;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		100000000000000000001201 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_DYLIB_INSTALL_NAME = "@rpath/$(EXECUTABLE_PATH)";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.StickerDay.Models;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		100000000000000000001202 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_DYLIB_INSTALL_NAME = "@rpath/$(EXECUTABLE_PATH)";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.StickerDay.Models;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		100000000000000000000900 /* Build configuration list for PBXProject "StickerDay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				100000000000000000001001 /* Debug */,
+				100000000000000000001002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		100000000000000000000901 /* Build configuration list for PBXNativeTarget "StickerDay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				100000000000000000001101 /* Debug */,
+				100000000000000000001102 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		100000000000000000000902 /* Build configuration list for PBXNativeTarget "StickerDayModels" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				100000000000000000001201 /* Debug */,
+				100000000000000000001202 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 100000000000000000000501 /* Project object */;
+}

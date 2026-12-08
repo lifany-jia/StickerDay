@@ -1,0 +1,23 @@
+{
+  "images": [
+    {
+      "filename": "EventIllustratedShoppingMale.png",
+      "idiom": "universal",
+      "scale": "1x"
+    },
+    {
+      "filename": "EventIllustratedShoppingMale@2x.png",
+      "idiom": "universal",
+      "scale": "2x"
+    },
+    {
+      "filename": "EventIllustratedShoppingMale@3x.png",
+      "idiom": "universal",
+      "scale": "3x"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

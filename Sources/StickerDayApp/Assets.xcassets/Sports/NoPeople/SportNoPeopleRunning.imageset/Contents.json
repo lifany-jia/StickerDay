@@ -1,0 +1,23 @@
+{
+  "images": [
+    {
+      "filename": "SportNoPeopleRunning.png",
+      "idiom": "universal",
+      "scale": "1x"
+    },
+    {
+      "filename": "SportNoPeopleRunning@2x.png",
+      "idiom": "universal",
+      "scale": "2x"
+    },
+    {
+      "filename": "SportNoPeopleRunning@3x.png",
+      "idiom": "universal",
+      "scale": "3x"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}
